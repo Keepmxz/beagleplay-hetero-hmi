@@ -1,0 +1,21 @@
+[1/7] Building C object CMakeFiles/app.dir/src/main.c.obj
+E:/Zephyr/my_project/beagleplay/sensor_report/src/main.c: In function 'hdc1080_report':
+E:/Zephyr/my_project/beagleplay/sensor_report/src/main.c:137:69: warning: implicit conversion from 'float' to 'double' when passing argument to function [-Wdouble-promotion]
+  137 |         printk("SENSOR hdc1080(0x40): temp=%.2f C hum=%.2f %%RH\n", temp, hum);
+      |                                                                     ^~~~
+E:/Zephyr/my_project/beagleplay/sensor_report/src/main.c:137:75: warning: implicit conversion from 'float' to 'double' when passing argument to function [-Wdouble-promotion]
+  137 |         printk("SENSOR hdc1080(0x40): temp=%.2f C hum=%.2f %%RH\n", temp, hum);
+      |                                                                           ^~~
+[2/7] Linking C static library app\libapp.a
+[3/7] Linking C executable zephyr\zephyr_pre0.elf; Logical command for additional byproducts on target: zephyr_pre0
+[4/7] Generating linker.cmd
+[5/7] Generating isr_tables.c, isr_tables_vt.ld, isr_tables_swi.ld
+[6/7] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
+[7/7] Linking C executable zephyr\zephyr.elf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:       29248 B       192 KB     14.88%
+             RAM:       23404 B        64 KB     35.71%
+       RSC_TABLE:         140 B         4 KB      3.42%
+             DDR:           0 B     14332 KB      0.00%
+        IDT_LIST:           0 B        32 KB      0.00%
+Generating files from E:/Zephyr/my_project/beagleplay/sensor_report/build/zephyr/zephyr.elf for board: beagleplay/am6254/m4
